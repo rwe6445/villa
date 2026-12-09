@@ -1,0 +1,6 @@
+09:27:51 00_env EXIT=0 0s
+09:28:49 01a_setup EXIT=0 58s
+09:29:31 01_before_sync EXIT=1 43s
+09:33:15 02_apt_install EXIT=0 223s
+12:45:39 03_after_sync EXIT=0 11544s
+12:45:53 04_import EXIT=0 14s
