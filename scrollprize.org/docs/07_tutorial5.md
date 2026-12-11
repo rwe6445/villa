@@ -174,11 +174,11 @@ The ink detection pipeline lives in the [villa repository](https://github.com/Sc
 sudo apt-get install -y --no-install-recommends build-essential pkg-config ninja-build \
   qt6-base-dev nlohmann-json3-dev libboost-dev libceres-dev libeigen3-dev libsuitesparse-dev \
   libopencv-dev libopencv-contrib-dev libblosc-dev libblosc2-dev libconcurrentqueue-dev \
-  libzstd-dev liblz4-dev libsqlite3-dev libcurl4-openssl-dev zlib1g-dev \
+  libzstd-dev liblz4-dev libsqlite3-dev libcurl4-openssl-dev libssl-dev zlib1g-dev \
   libtiff-dev libpng-dev libjpeg-dev
 ```
 
-Qt6 Core is needed even on a headless machine. Compiling these packages takes a while: on a 2-core machine (a free Google Colab runtime) the first `uv sync --extra models` took a little over three hours. The [volume-cartographer README](https://github.com/ScrollPrize/villa/blob/main/volume-cartographer/README.md#python-source-builds) covers other platforms. The environment uses Python 3.14, which `uv` downloads by itself.
+Qt6 Core is needed even on a headless machine. Compiling these packages takes a while: on a 2-core machine (a free Google Colab runtime) the first `uv sync --extra models` took a little over three hours. If the build is killed for running out of memory, limit the number of parallel compile jobs, for example with `CMAKE_BUILD_PARALLEL_LEVEL=4 uv sync --extra models`. The [volume-cartographer README](https://github.com/ScrollPrize/villa/blob/main/volume-cartographer/README.md#python-source-builds) covers other platforms. The environment uses Python 3.14, which `uv` downloads by itself.
 :::
 
 ```bash
