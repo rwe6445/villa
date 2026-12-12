@@ -1,0 +1,6 @@
+$ uv run --no-sync --extra models python -c "import torch, vc_reader, vc; print('torch', torch.__version__); print('vc_reader ok'); print('volume-cartographer (vc) ok')"
+torch 2.12.1+cu130
+vc_reader ok
+volume-cartographer (vc) ok
+
+EXIT=0 ELAPSED_S=14

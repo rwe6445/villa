@@ -1,0 +1,9 @@
+$ curl -LsSf https://astral.sh/uv/install.sh | sh && git clone -q https://github.com/ScrollPrize/villa.git && git -C villa rev-parse HEAD
+downloading uv 0.13.13 x86_64-unknown-linux-gnu
+installing to /usr/local/bin
+  uv
+  uvx
+everything's installed!
+514d256b8c73e4bf6f6ac8037245ec8237ae6d71
+
+EXIT=0 ELAPSED_S=58

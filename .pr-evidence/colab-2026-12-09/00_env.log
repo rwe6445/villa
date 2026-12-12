@@ -1,0 +1,13 @@
+$ date -u; lsb_release -a; nproc; free -g; which nvcc || echo no-nvcc
+Wed Dec  9 09:27:51 AM UTC 2026
+Distributor ID:	Ubuntu
+Description:	Ubuntu 24.04.5 LTS
+Release:	24.04
+Codename:	noble
+2
+               total        used        free      shared  buff/cache   available
+Mem:              12           0           9           0           2          11
+Swap:              0           0           0
+no-nvcc
+
+EXIT=0 ELAPSED_S=0

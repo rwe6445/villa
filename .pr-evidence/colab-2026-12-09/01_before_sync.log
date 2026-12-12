@@ -1,0 +1,147 @@
+$ uv sync --extra models
+Downloading cpython-3.14.10-linux-x86_64-gnu (download) (35.2MiB)
+ Downloaded cpython-3.14.10-linux-x86_64-gnu (download)
+Using CPython 3.14.10
+Creating virtual environment at: .venv
+Resolved 258 packages in 4ms
+   Building vc-reader @ file:///content/villa/vc_reader
+   Building villa-gpu-manager @ file:///content/villa/gpu_manager
+   Building vc-object-store @ file:///content/villa/vc_object_store
+   Building volume-cartographer @ file:///content/villa/volume-cartographer
+   Building vesuvius @ file:///content/villa/vesuvius
+Downloading pyarrow (52.5MiB)
+Downloading nvidia-curand (56.8MiB)
+Downloading pydantic-core (2.0MiB)
+Downloading networkx (2.0MiB)
+Downloading kiwisolver (1.4MiB)
+Downloading soundfile (1.3MiB)
+Downloading hf-xet (4.3MiB)
+Downloading sympy (6.0MiB)
+Downloading timm (2.4MiB)
+Downloading opencv-python-headless (58.4MiB)
+Downloading numcodecs (8.8MiB)
+Downloading nibabel (3.1MiB)
+Downloading pandas (10.4MiB)
+Downloading fonttools (4.7MiB)
+Downloading numpy (15.9MiB)
+Downloading rdkit (35.5MiB)
+Downloading pillow (6.3MiB)
+Downloading triton (188.6MiB)
+Downloading torch (507.6MiB)
+Downloading blosc2 (6.4MiB)
+Downloading plotly (9.4MiB)
+Downloading imageio-ffmpeg (28.1MiB)
+Downloading cuda-bindings (6.2MiB)
+Downloading scikit-image (13.1MiB)
+Downloading wandb (25.5MiB)
+Downloading matplotlib (10.6MiB)
+Downloading bokeh (6.1MiB)
+Downloading connected-components-3d (4.6MiB)
+Downloading llvmlite (57.1MiB)
+Downloading torchvision (7.3MiB)
+Downloading simpleitk (50.3MiB)
+Downloading scikit-learn (8.7MiB)
+Downloading scipy (33.6MiB)
+Downloading imagecodecs (27.5MiB)
+Downloading nvidia-cuda-cupti (10.2MiB)
+Downloading numba (3.7MiB)
+Downloading nvidia-cuda-nvrtc (86.0MiB)
+Downloading nvidia-cufile (1.2MiB)
+Downloading nvidia-cusparselt-cu13 (162.3MiB)
+Downloading nvidia-nvshmem-cu13 (57.6MiB)
+Downloading nvidia-cuda-runtime (2.1MiB)
+Downloading nvidia-cufft (204.2MiB)
+Downloading nvidia-cusparse (139.2MiB)
+Downloading nvidia-cusolver (191.6MiB)
+Downloading nvidia-cudnn-cu13 (349.2MiB)
+Downloading nvidia-nvjitlink (38.8MiB)
+Downloading nvidia-nccl-cu13 (196.4MiB)
+Downloading nvidia-cublas (403.5MiB)
+ Downloaded nvidia-cufile
+Downloading pygments (1.2MiB)
+Downloading setuptools (1.0MiB)
+ Downloaded nvidia-cuda-runtime
+ Downloaded kiwisolver
+ Downloaded soundfile
+ Downloaded pygments
+ Downloaded pydantic-core
+ Downloaded setuptools
+ Downloaded networkx
+ Downloaded timm
+ Downloaded nibabel
+ Downloaded nvidia-cuda-cupti
+ Downloaded numba
+ Downloaded hf-xet
+ Downloaded connected-components-3d
+ Downloaded fonttools
+   Building acvl-utils==0.2.6
+ Downloaded pillow
+ Downloaded cuda-bindings
+ Downloaded bokeh
+ Downloaded sympy
+ Downloaded blosc2
+ Downloaded torchvision
+ Downloaded scikit-learn
+ Downloaded numcodecs
+ Downloaded plotly
+ Downloaded pandas
+ Downloaded matplotlib
+ Downloaded scikit-image
+ Downloaded numpy
+ Downloaded wandb
+ Downloaded imagecodecs
+      Built villa-gpu-manager @ file:///content/villa/gpu_manager
+ Downloaded imageio-ffmpeg
+      Built vesuvius @ file:///content/villa/vesuvius
+ Downloaded scipy
+      Built acvl-utils==0.2.6
+ Downloaded rdkit
+ Downloaded nvidia-nvjitlink
+error: Failed to build `volume-cartographer @ file:///content/villa/volume-cartographer`
+  cause: The build backend returned an error
+  cause: Call to `scikit_build_core.build.build_editable` failed (exit status: 1)
+
+         [stdout]
+         *** scikit-build-core 1.1.2 using CMake 3.31.10 (editable)
+         *** Configuring CMake...
+         loading initial cache file /tmp/tmpn28hkz2h/build/CMakeInit.txt
+         -- The C compiler identification is GNU 13.3.0
+         -- The CXX compiler identification is GNU 13.3.0
+         -- Detecting C compiler ABI info
+         -- Detecting C compiler ABI info - done
+         -- Check for working C compiler: /usr/bin/cc - skipped
+         -- Detecting C compile features
+         -- Detecting C compile features - done
+         -- Detecting CXX compiler ABI info
+         -- Detecting CXX compiler ABI info - done
+         -- Check for working CXX compiler: /usr/bin/c++ - skipped
+         -- Detecting CXX compile features
+         -- Detecting CXX compile features - done
+         -- Configuring incomplete, errors occurred!
+
+         [stderr]
+         CMake Error at CMakeLists.txt:493 (find_package):
+           By not providing "FindCeres.cmake" in CMAKE_MODULE_PATH this project has
+           asked CMake to find a package configuration file provided by "Ceres", but
+           CMake did not find one.
+
+           Could not find a package configuration file provided by "Ceres" with any of
+           the following names:
+
+             CeresConfig.cmake
+             ceres-config.cmake
+
+           Add the installation prefix of "Ceres" to CMAKE_PREFIX_PATH or set
+           "Ceres_DIR" to a directory containing one of the above files.  If "Ceres"
+           provides a separate development package or SDK, be sure it has been
+           installed.
+
+
+
+         *** CMake configuration failed
+
+hint: `volume-cartographer` was included because `vesuvius[models]` depends on `volume-cartographer`
+
+hint: Build failures usually indicate a problem with the package or the build environment
+
+EXIT=1 ELAPSED_S=43
